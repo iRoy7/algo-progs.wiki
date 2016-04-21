@@ -18,6 +18,7 @@ https://msdn.microsoft.com/en-us/library/59ey50w6.aspx
 
 
 [Code Test]
+
 https://www.acmicpc.net/
 
 https://www.topcoder.com/
@@ -27,6 +28,7 @@ http://codeforces.com/
 
 
 [Git Hub]
+
 https://github.com/careercup/CtCI-6th-Edition
 
 https://github.com/ilyoan/note/wiki/problem-solving
