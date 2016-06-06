@@ -11,10 +11,21 @@ http://slides.com/gangseoklee/aps#/
 
 http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-006-introduction-to-algorithms-fall-2011/lecture-videos/
 
-http://mathforum.org/dr.math/faq/
-
 https://msdn.microsoft.com/en-us/library/59ey50w6.aspx
 
+http://www.programmingsimplified.com/c-program-examples
+
+http://devr.tistory.com/
+
+http://mathforum.org/dr.math/faq/
+
+http://codingthematrix.com
+
+http://codecogs.com
+
+http://www.crackingthecodinginterview.com
+
+http://www.geeksforgeeks.org/top-10-algorithms-in-interview-questions/
 
 
 [Code Test]
@@ -25,6 +36,11 @@ https://www.topcoder.com/
 
 http://codeforces.com/
 
+https://algospot.com
+
+https://www.codeground.org
+
+http://www.practice.geeksforgeeks.org/
 
 
 [Git Hub]
