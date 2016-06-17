@@ -67,7 +67,7 @@ Array traversal: ~ N까지
 
 int N;
 
-int S[SZ_N];
+int S[ SZ_N ];
 
 int max_val;
 
@@ -90,9 +90,9 @@ Map array traversal: 4방향 완전 탐색
 
 int Y, X;
 
-int map[MAX_ROW+1][MAX_COL+1];
+int map[ MAX_ROW+1 ][ MAX_COL+1 ];
 
-bool visited[MAX_ROW+1][MAX_COL+1];
+bool visited[ MAX_ROW+1 ][ MAX_COL+1 ];
 
 void recur(int y, int x) {
    // 경계를 벗어나는지 검사
