@@ -1,0 +1,18 @@
+* Qsort
+
+// 이분법을 이용한 qsort
+static void
+qsort(int s, int e) {
+   if (s >= e) return;
+   int l, r, p, tmp;
+   l = s-1, r = e+1, p = a[(s+e)/2];
+   while (1) {
+      while (a[++l] < p);
+      while (a[--r] > p);
+      if (l >= r) break;
+      tmp = a[l], a[l] = a[r], a[r] = tmp;
+   }
+   qsort(s, l-1);
+   qsort(r+1, e);
+}
+
