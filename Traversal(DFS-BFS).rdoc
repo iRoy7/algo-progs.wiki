@@ -4,6 +4,7 @@
 
 
 bool visited[ SZ_N ];
+
 bool finished[ SZ_N ];
 
 void dfs(int u) {
