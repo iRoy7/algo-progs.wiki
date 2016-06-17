@@ -1,7 +1,10 @@
 * Qsort
 
 // 이분법을 이용한 qsort
+
+
 static void
+
 qsort(int s, int e) {
    if (s >= e) return;
    int l, r, p, tmp;
