@@ -1,0 +1,27 @@
+* DFS Graph 탐색
+
+// traversal via DFS
+bool visited[SZ_N];
+bool finished[SZ_N];
+
+void dfs(int u) {
+   // 이미 방문했었는지 검사
+   if (visited[u]) return;
+
+   // u번째 정점을 지금 방문함
+   visited[u] = true;
+   printf(" %d\n", u);
+
+   // 인접한 정점을 방문
+   int v;
+   for (v = 1; v <= N; v++) {
+      if (v == u) continue;
+      if (a[u][v]) {
+         dfs(v);
+      }
+   }
+   
+   // u번째 정점 방문을 마침
+   finished[u] = true;
+}
+
