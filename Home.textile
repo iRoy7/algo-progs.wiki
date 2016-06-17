@@ -1,6 +1,6 @@
-=== === === === === Welcome to the algo-progs wiki!
+ Welcome to the algo-progs wiki!
 
-문제를 접근하는 방법에 대한 Comment:
+=== === === === === 문제를 접근하는 방법에 대한 Comment:
 
 	1. 시간 복잡도를 파악하라
            T = 50, N <=500
@@ -33,6 +33,7 @@
 
 	13. 그 외 계산 문제, 패턴 문제
 	
+
 
 = = = = = Exam:
 
