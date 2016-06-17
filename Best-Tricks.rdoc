@@ -36,6 +36,7 @@ scanf(" %[^\n]\n", str);
 
 
 T= 3
+
 S01D02H03H04
 
 H02H10S11H02
@@ -64,4 +65,36 @@ struct Foo {
    int bar;
    Foo(void): bar(0) {}
 };
+
+
+* 나머지 연산
+(a+b)%m = (a%m)+(b%m)%m
+(a*b)%m = (a%m)*(b%m)%m
+
+* 최대 공약수(GCD) // 유클리드 호제
+int gcd(int a, int b) {
+   return (b == 0)? a : gcd(b, a%b);
+}
+
+* 최소 공배수(LCM)
+int lcm(int a, int b) {
+   return (a/gcd(a, b))*b;
+
+* 소수 (Primes) // 에라토스테네스
+NP[0] = NP[1] = 1;
+for (ii = 2; (ii*ii) < MAX; ii++) {
+   if (!NP[ii]) {
+      for (j = ii*ii; j < MAX; j += ii)
+         NP[ii] = 1;
+   }
+}
+
+- 소수인가?
+bool is_Prime(int n) {
+   if (n < 2) return false;
+   for (int ii = 2; (ii*ii) <= n; ii++)
+      if (n%ii == 0) return false;
+   return true;
+}
+
 
