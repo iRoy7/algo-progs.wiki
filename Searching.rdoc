@@ -1,0 +1,34 @@
+* Binary Search
+
+while (left <= right) {
+   int mid = (left+right)/2;
+   if (a[mid] == x) {
+      position = mid;
+      break;
+   }
+   else if (a[mid] > x) {
+      right = mid -1;
+   }
+   else {
+      left = mid+1;
+}
+
+
+static bool
+
+bisearch(int *data, int low, int up, int key) {
+   int pos;
+   pos = (low+up)/2;
+
+   while(data[pos] != key && (low <= up)) {
+      if (data[pos] > key)
+         up = pos-1;
+      else
+         low = pos+1;
+      pos = (low+up)/2;
+   }
+
+   if (low <= up) return true;
+   else return false;
+}
+
