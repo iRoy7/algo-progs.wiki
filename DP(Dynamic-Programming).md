@@ -1,4 +1,6 @@
 * DP Format
+
+// Dynamic Table Definition
 int DT[2500][2500];
 
 int some_Obsurefunc(int a, int b) {
