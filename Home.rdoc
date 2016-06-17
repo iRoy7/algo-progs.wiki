@@ -11,12 +11,17 @@
 3. 수학
 
 4. 정렬(Sorting)
+
    -. qsort
 
 5. 탐색(Search/Traversal)
+
    -. 완전탐색(재귀와 반복)
+
    -. 분할정복(Binary Search)
+
    -. Tree/Graph
+
    -. DFS/BFS
 
 6. Dynamic Programming
