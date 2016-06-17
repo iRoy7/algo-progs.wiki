@@ -87,8 +87,8 @@ int lcm(int a, int b) {
 * 소수 (Primes) // 에라토스테네스
 
 int NP[MAX];
-NP[0] = 1;
-NP[1] = 1;
+NP[ 0 ] = 1;
+NP[ 1 ] = 1;
 for (ii = 2; (ii*ii) < MAX; ii++) {
    if (!NP[ii]) {
       for (j = ii*ii; j < MAX; j += ii)
