@@ -25,4 +25,25 @@ for (ii = 0; ii < N; ii++)
          mi = ii, mj = j;
    }
 
-*
+
+* Bit operation
+
+2^n => 1 << n (원소가 n개일때 모든 부분집합의 수)
+
+6개의 원소를 갖는 집합
+
+{1, 4, 5, 6, 7, 9} 를 표현하는 정수는 754
+
+2^1 + 2^4 + 2^5 + 2^6 + 2^7 + 2^9
+= 1 0 1 1 1 1 0 0 1 0 (2)
+= 754 (10)
+
+
+* Sqrt 구하기
+
+double find_sqrt(double num) {
+   double estimation = 1.0;
+   for (ii = 0; ii < 20; ii++)
+      estimation = (estimation + (num/estimation))/2.0;
+   return estimation;
+}
