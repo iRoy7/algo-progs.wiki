@@ -1,0 +1,33 @@
+* Queue
+
+struct Queue {
+   int head, tail;
+   int containers[QR];
+   Queue(void): head(0), tail(0) {}
+   void init() { head = tail = 0; }
+   bool is_empty() { return head == tail; }
+   void enqueue(int x) { containers[tail++] = x; }
+   int dequeuer() { return containers[head++]; }
+   int front() { return containers[head]; }
+   int size() { return tail - head; }
+};
+
+struct Queue q;
+
+
+* Stack
+
+
+struct Stack {
+   int size;
+   int data[SZ];
+   Stack(void): size(0) {}
+   void init() { size = 0; }
+   bool is_empty() { return size == 0; }
+   void push(int x) { data[size++] = x; }
+   int pop() { return (is_empty())? -1 : data[--size]; }
+   int top() { return (is_empty())? -1 : data[size-1]; }
+};
+
+struct Stack st;
+
