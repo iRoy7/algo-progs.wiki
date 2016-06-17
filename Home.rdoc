@@ -1,0 +1,30 @@
+=  Welcome to the algo-progs wiki!
+
+알고리즘을 배운다고 할 때 공부해야할 것들
+
+0. 데이터 입/출력
+1. 선형자료
+2. 비선형자료
+3. 수학
+4. 정렬
+5. 완전탐색(재귀와 반복)
+6. 분할정복(Binary Search)
+7. Tree/Graph
+8. Traversal(DFS/BFS)
+9. Dynamic Programming
+10. Problem Solving
+
+------------------------------------
+주요 무기들:
+1. 최대공약수(GCD): 유클리드호제 (*b가 중요)
+2. 최소공배수(LCM): Overflow 조심!
+3. 소수(Primes): 에라토스네체 (2이상)
+4. 정렬(Qsort): 이분법
+5. 탐색
+   BS(Binary Search)
+   DFS with Recursion (Base cases, 조건, Safe 확인)
+   BFS with Queue (Base cases, 조건, Safe 확인)
+6. 순열/조합
+
+
+
