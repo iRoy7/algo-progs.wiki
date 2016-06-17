@@ -1,8 +1,13 @@
-Welcome to the algo-progs wiki!
+=== === === === === Welcome to the algo-progs wiki!
 
 문제를 접근하는 방법에 대한 Comment:
 
 	1. 시간 복잡도를 파악하라
+           T = 50, N <=500
+           O(N^2): 2중 for
+           N^2 = 500^2 = 250,000
+           Test Case가 50개 * 250,000 = 12,500,000
+           따라서, 해결가능
 
 	2. Type 과 저장공간 선언이 적절한지 파악하라
 
@@ -18,17 +23,18 @@ Welcome to the algo-progs wiki!
 
 	8. DFS/BFS에서 Visited[]의 처리를 주의하라
 
-	9. 이진 탐색의 경우, low bound/upper bound 영역과 Mid값 처리에 유의하라
+	9. 이진 탐색의 경우, lower bound/upper bound 영역과 Mid값 처리에 유의하라
 
 	10. 최단거리-> DFS 
 
 	11. 경로찾기 -> BFS
 
-	12. 최적의 값, 상한, 하한 -> 이진탐색
+	12. 최적의 값, 상한, 하한 -> 분할정복(이진탐색)
 
 	13. 그 외 계산 문제, 패턴 문제
 	
-Exam:
+
+= = = = = Exam:
 
 	1. 문제를 충분히 읽고, 문제에 집중하고
 
@@ -45,7 +51,9 @@ Exam:
 
 	5. Runtime error: 입력(scanf), char
 
-	Type overflow, buffer(array) overflow
+	Type overflow, buffer(array) overflow <- Segmentation
+  
+        Stack overflow: 재귀함수를 많이 호출 함수 안에 큰 배열을 선언하여 사용시
 
 	특히, 계산 중 overflow 주의!
 
