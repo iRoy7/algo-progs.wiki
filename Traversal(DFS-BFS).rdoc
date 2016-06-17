@@ -1,8 +1,10 @@
 * DFS Graph 탐색
 
 // traversal via DFS
-bool visited[SZ_N];
-bool finished[SZ_N];
+
+
+bool visited[ SZ_N ];
+bool finished[ SZ_N ];
 
 void dfs(int u) {
    // 이미 방문했었는지 검사
