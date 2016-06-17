@@ -28,3 +28,43 @@ void dfs(int u) {
    finished[u] = true;
 }
 
+
+static void
+
+dfs (int vtx, int fare) {
+   if (vtx == n) { // 끝까지 갔을 때, base cases
+      if (fare < min_fare) min_fare = fare;
+      return;
+   }
+   
+   for (ii = 1; ii < n; ii++) {
+      if (!visited[ii] & map[vtx][ii]) { // vtx->ii노드로 이동가능
+         visited[ii] = true;
+         dfs(ii, fare+map[vtx][ii]); // 현재까지의 비용
+         visited[ii] = false;
+      }
+   }
+}
+
+
+static void
+
+dfs( int row, int sum ) {
+   if (row == n) { 
+      if (sum < min_sum) min_sum = sum;
+      return;
+   }
+
+   for (ii = 0; ii < n ; ii++) {
+      // 조건없이 모두 방문가능한 경우
+
+      // dfs(row+1, sum+a[row][ii]);
+
+      // 조건: 하나의 COL만
+      if (!col[ii]) {
+         col[ii] = 1;
+         dfs(row+1, sum+a[row][ii]);
+         col[ii] = 0;
+      }
+   }
+}
