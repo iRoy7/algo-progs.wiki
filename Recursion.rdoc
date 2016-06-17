@@ -24,7 +24,7 @@ int recur_Fibo(int k) {
 Factorial: ~ N까지
 
 int recur_Fact(int n) {
-   if (n == 0) return 1;
+   if (n == 0 || n == 1) return 1;
    return n * recur_Fact(n - 1);
 }
 
